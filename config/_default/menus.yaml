@@ -1,0 +1,27 @@
+hide_download: true
+hide_download_original: null
+leftnav:
+- identifier: 16e1b264-1a1b-f891-3803-eebc185ee9d2
+  name: Syllabus
+  pageRef: /pages/syllabus
+  weight: 10
+- identifier: 8526e18c-b6b7-e787-a43b-5aa07bd17353
+  name: Readings
+  pageRef: /pages/readings
+  weight: 20
+- identifier: f7038a8f-2b52-6de0-9b69-252d4e671a7f
+  name: Lecture Notes
+  pageRef: /pages/lecture-notes
+  weight: 30
+- identifier: 31e1c790-ede2-d3a2-da3b-061bbd490551
+  name: Assignments
+  pageRef: /pages/assignments
+  weight: 40
+- identifier: b26a5955-7f21-b651-af8f-9e5d0d4e967e
+  name: Related Resources
+  pageRef: /pages/related-resources
+  weight: 50
+- identifier: 1ac15748-be04-f7b0-d210-91c05686f9f9
+  name: Study Materials
+  pageRef: /pages/study-materials
+  weight: 60
